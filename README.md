@@ -55,11 +55,25 @@ Confirme que sua rede não bloqueia os sites acima antes do dia do minicurso.
 
 ## Repositórios
 
-| Repositório | Descrição |
+O minicurso usa dois repositórios **template**, um para o back-end e outro para o front-end. Você não vai clonar nem fazer fork deles: vai criar o **seu próprio repositório** a partir de cada um.
+
+| Template | Descrição |
 |---|---|
-| `minicurso-backend-test` | API FastAPI (Achados e Perdidos) |
-| `frontend-deploy-test` | Front-end React + Vite |
-| `minicurso-docs` | Esta documentação |
+| [api-deploy-free-minicurso-etal](https://github.com/franklin-samuel/api-deploy-free-minicurso-etal) | API FastAPI + PostgreSQL (Achados e Perdidos) |
+| [frontend-deploy-free-minicurso-etal](https://github.com/franklin-samuel/frontend-deploy-free-minicurso-etal) | Front-end React + Vite |
+
+### Criando o seu repositório a partir do template
+
+Repita para cada um dos dois templates:
+
+1. Abra o repositório do template no GitHub.
+2. Clique em **Use this template** e depois em **Create a new repository**.
+3. Escolha a sua conta como dona, dê um nome ao repositório e crie.
+4. Clone o **seu** repositório (não o template) na sua máquina.
+
+{% hint style="info" %}
+Os secrets e o deploy automático ficam no **seu** repositório. Em um template, você não tem permissão para configurá-los.
+{% endhint %}
 
 ## Sobre o ministrante
 
