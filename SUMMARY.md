@@ -19,6 +19,7 @@
 * [Visão geral](momento-3-backend/README.md)
 * [Deploy no Render](momento-3-backend/render.md)
 * [Banco de dados no Neon](momento-3-backend/neon.md)
+* [Deploy hook: CI/CD completo](momento-3-backend/deploy-hook.md)
 
 ## Momento 4 — Front-end e acabamento
 

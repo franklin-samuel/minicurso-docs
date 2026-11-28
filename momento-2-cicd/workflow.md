@@ -7,7 +7,7 @@ Isso é **CI/CD**:
 * **CI (integração contínua):** a cada mudança, o código é preparado e verificado automaticamente.
 * **CD (entrega contínua):** o resultado vai para onde precisa ir, sem passos manuais.
 
-Nesta etapa o workflow faz lint, testes, build e push. O deploy no Render entra no Momento 3.
+Nesta etapa o workflow faz lint, testes, build e push. O deploy automático no Render entra no Momento 3, com o [deploy hook](../momento-3-backend/deploy-hook.md).
 
 ## Pré-requisito
 

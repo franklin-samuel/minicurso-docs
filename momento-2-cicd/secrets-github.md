@@ -6,6 +6,8 @@ A solução são os **secrets**: valores guardados pelo GitHub, fora do código,
 
 ## Quais secrets criar
 
+Agora vamos criar dois secrets. Mais adiante, no Momento 3, você acrescenta um terceiro, o `RENDER_DEPLOY_HOOK`, no mesmo lugar (veja [Deploy hook](../momento-3-backend/deploy-hook.md)).
+
 | Nome | Valor |
 |---|---|
 | `DOCKER_USERNAME` | Seu nome de usuário do Docker Hub |
