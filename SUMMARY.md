@@ -24,9 +24,9 @@
 
 ## Momento 4 — Front-end e acabamento
 
-* [Visão geral](momento-4-front-end-e-acabamento/momento-4-frontend.md)
-* [Deploy do front-end no Vercel](momento-4-front-end-e-acabamento/vercel.md)
-* [Resolvendo o CORS](momento-4-front-end-e-acabamento/cors.md)
+* [Visão geral](momento-4-frontend/README.md)
+* [Deploy do front-end no Vercel](momento-4-frontend/vercel.md)
+* [Resolvendo o CORS](momento-4-frontend/cors.md)
 * [Cold start: Uptime Robot](momento-4-frontend/cold-start.md)
 
 ## Apoio
