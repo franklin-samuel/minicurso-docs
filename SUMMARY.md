@@ -27,7 +27,6 @@
 * [Visão geral](momento-4-front-end-e-acabamento/momento-4-frontend.md)
 * [Deploy do front-end no Vercel](momento-4-front-end-e-acabamento/vercel.md)
 * [Resolvendo o CORS](momento-4-front-end-e-acabamento/cors.md)
-* [Cold start: Uptime Robot](momento-4-front-end-e-acabamento/cold-start.md)
 
 ## Apoio
 
