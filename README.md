@@ -23,10 +23,10 @@ Ao final, você terá um projeto funcional e acessível por uma URL pública.
 
 | Momento                                                     | Tema                   | O que sai dele                                            |
 | ----------------------------------------------------------- | ---------------------- | --------------------------------------------------------- |
-| [1](momento-1-preparando-a-api/momento-1-api.md)            | Preparando a API       | API rodando local, testes, imagem Docker                  |
-| [2](momento-2-pipeline-de-ci-cd/momento-2-cicd.md)          | Pipeline de CI/CD      | Workflow publicando a imagem no Docker Hub, banco no Neon |
-| [3](momento-3-deploy-do-back-end/momento-3-backend.md)      | Deploy do back-end     | API no ar no Render, conectada ao banco                   |
-| [4](momento-4-front-end-e-acabamento/momento-4-frontend.md) | Front-end e acabamento | Front no Vercel falando com a API, sem erro de CORS       |
+| [1](momento-1-api/README.md)            | Preparando a API       | API rodando local, testes, imagem Docker                  |
+| [2](momento-2-cicd/README.md)          | Pipeline de CI/CD      | Workflow publicando a imagem no Docker Hub, banco no Neon |
+| [3](momento-3-backend/README.md)      | Deploy do back-end     | API no ar no Render, conectada ao banco                   |
+| [4](momento-4-frontend/README.md) | Front-end e acabamento | Front no Vercel falando com a API, sem erro de CORS       |
 
 ## Pré-requisitos
 
@@ -71,7 +71,7 @@ Repita para cada um dos dois templates:
 3. Escolha a sua conta como dona, dê um nome ao repositório e crie.
 4. Clone o **seu** repositório (não o template) na sua máquina.
 
-O passo a passo completo, inclusive pelo terminal, está em [Criando o seu repositório a partir do template](momento-1-preparando-a-api/clonando-template.md).
+O passo a passo completo, inclusive pelo terminal, está em [Criando o seu repositório a partir do template](momento-1-api/clonando-template.md).
 
 {% hint style="info" %}
 Os secrets e o deploy automático ficam no **seu** repositório. Em um template, você não tem permissão para configurá-los.
