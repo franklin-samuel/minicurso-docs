@@ -7,7 +7,6 @@ A imagem está no Docker Hub, mas ainda ninguém acessa a sua API. Neste momento
 * [Criar o serviço no Render](render.md) a partir da imagem do Docker Hub e configurar as variáveis de ambiente
 * [Criar o banco PostgreSQL no Neon](neon.md) e conectar a API a ele
 * [Ligar o pipeline ao Render com um deploy hook](deploy-hook.md), para o deploy acontecer sozinho
-* Entender o cold start do plano gratuito e monitorar a API com o Uptime Robot
 * Dica: storage de arquivos com um bucket S3 (Cloudflare R2)
 
 ## Ao final deste momento
@@ -24,4 +23,3 @@ push na main → lint → testes → build → imagem no Docker Hub → deploy n
 |---|---|
 | **Variável de ambiente** | Configuração que muda entre ambientes (local, produção) sem alterar o código |
 | **Deploy hook** | URL secreta que, ao ser chamada, manda o Render atualizar o serviço |
-| **Cold start** | Demora na primeira requisição, quando o serviço gratuito "dormiu" por falta de uso |

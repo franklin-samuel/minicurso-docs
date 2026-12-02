@@ -99,6 +99,17 @@ Detalhes em [Deploy do front-end no Vercel](momento-4-frontend/vercel.md).
 | Adicionei a variável e nada mudou | Variáveis `VITE_*` só entram no build. Faça Redeploy |
 | O Vercel não lista o repositório | A integração não tem acesso a ele. Ajuste as permissões no GitHub |
 
+## Cold start e Uptime Robot
+
+Detalhes em [Cold start: Uptime Robot](momento-4-frontend/cold-start.md).
+
+| Sintoma | Causa provável |
+|---|---|
+| A primeira requisição demora cerca de um minuto | Cold start: o Render desligou o serviço por 15 minutos sem tráfego. Configure o monitor HTTP |
+| O cold start continua com o monitor criado | Monitor pausado, URL de outro serviço, ou caminho diferente de `/health` |
+| Monitor Down com `404` | A URL do monitor precisa terminar em `/health` |
+| O Render suspendeu os serviços gratuitos | As 750 horas do mês acabaram. Mantenha apenas um serviço acordado |
+
 ## CORS
 
 Detalhes em [Resolvendo o CORS](momento-4-frontend/cors.md).
