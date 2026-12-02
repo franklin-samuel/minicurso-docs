@@ -71,6 +71,8 @@ Repita para cada um dos dois templates:
 3. Escolha a sua conta como dona, dê um nome ao repositório e crie.
 4. Clone o **seu** repositório (não o template) na sua máquina.
 
+O passo a passo completo, inclusive pelo terminal, está em [Criando o seu repositório a partir do template](momento-1-api/clonando-template.md).
+
 {% hint style="info" %}
 Os secrets e o deploy automático ficam no **seu** repositório. Em um template, você não tem permissão para configurá-los.
 {% endhint %}

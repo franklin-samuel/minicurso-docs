@@ -5,6 +5,7 @@ Todo projeto que vai para a internet começa igual: precisa funcionar na sua má
 ## O que você vai fazer
 
 * Entender o problema: por que projetos pessoais ficam parados no notebook
+* [Criar o seu repositório a partir do template e clonar](clonando-template.md)
 * Rodar a API FastAPI localmente
 * Conferir o código com lint e testes automatizados
 * [Empacotar a API em um container com Docker](dockerfile.md)
@@ -19,5 +20,5 @@ Você terá:
 
 ## Antes de começar
 
-* Crie o seu repositório da API a partir do template (veja [Repositórios](../README.md#repositorios)).
+* Crie a conta no GitHub, caso ainda não tenha.
 * Tenha Git, Python 3.12, uv e Docker instalados.

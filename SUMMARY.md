@@ -5,6 +5,7 @@
 ## Momento 1 — Preparando a API
 
 * [Visão geral](momento-1-api/README.md)
+* [Criando o seu repositório a partir do template](momento-1-api/clonando-template.md)
 * [Dockerfile: empacotando a API](momento-1-api/dockerfile.md)
 
 ## Momento 2 — Pipeline de CI/CD
