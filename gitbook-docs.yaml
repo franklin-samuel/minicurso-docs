@@ -1,18 +1,11 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: Deploy gratuito
+  title: samukadev Docs
   structure:
-    - type: section
-      key: minicurso
-      title: Minicurso
-      path: minicurso
+    - type: space
+      key: space-1
+      title: Documentation
+      path: documentation
       default: true
-      children:
-        - type: space
-          key: minicurso-pt
-          title: Português
-          path: pt
-          default: true
-          content:
-            directory: ./
-            language: pt
+      content:
+        directory: ./documentation
